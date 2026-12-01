@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:iXCode}/iXCode",
+            "name": "Debug iXCode (iXCode)",
+            "target": "iXCode",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug iXCode (iXCode)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:iXCode}/iXCode",
+            "name": "Release iXCode (iXCode)",
+            "target": "iXCode",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release iXCode (iXCode)"
+        }
+    ]
+}
